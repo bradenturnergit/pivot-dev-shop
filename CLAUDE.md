@@ -1,7 +1,7 @@
 # pivot-dev-shop
 
 The placeholder site for Pivot Dev Shop (pivotdevshop.com) — the parent company.
-Static pages — the holding page, a case study, and a write-up per solution (`/garage`, `/organized`, `/my-doodles`) — with no build step, no
+Static pages — the holding page, a case study, a write-up per solution (`/garage`, `/organized`, `/my-doodles`), and `/privacy` + `/terms` — with no build step, no
 framework, and **one script on the brand pages: `public/analytics.js` (Google Analytics)** — see Analytics.
 Plus one private page, `/shipped`, with its own script — see The release log.
 
@@ -421,6 +421,29 @@ tokens only, and link the footer's Blog entry. The first post, `/blog/meet-famou
 is a copy of the one on playfamouspeople.com, which stays the original: its
 `<link rel="canonical">` points there so the two are not counted as duplicates, and the
 page says where it first appeared. The store-link buttons are a TODO until the links exist.
+
+## Privacy and terms (/privacy, /terms)
+
+`public/privacy.html` and `public/terms.html`, linked from every brand page's footer
+("Privacy · Terms"), same article shell and tokens-only rule, `analytics.js` like any
+brand page. They're the LLC's (Pivot Dev Shop LLC, a **Georgia** LLC), written for
+this site only: Famous People keeps its own policy on playfamouspeople.com, client
+work is governed by each client's contract, and My Doodles, the menu board and the
+sign-in pages are deliberately left out.
+
+- **The privacy policy describes what the site actually does**: Google Analytics
+  (cookies, the clicks `analytics.js` sends), Firebase Hosting's request logs, and
+  email. Add a form, a newsletter, a second analytics tool or ads, and the policy has
+  to change in the same pull request, or it's wrong.
+- **The GA opt-out is a link to Google's own browser add-on**, not something built
+  here. US law doesn't require more; targeting the EU/UK would mean a consent banner
+  (see Analytics).
+- **The terms are what protect the business**: as-is, liability capped at $100,
+  ideas sent before an NDA aren't confidential, Georgia law and courts, and a
+  project's written agreement wins over them.
+- **Change the "Effective" date in the byline with any change to what either says.**
+  Plain wording on purpose; no em dashes, same copy rules as the rest of the site.
+  They haven't had a lawyer's review yet.
 
 ## Never mix literal values and a var() in the `font:` shorthand
 

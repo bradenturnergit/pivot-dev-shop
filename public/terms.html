@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use · Pivot Dev Shop</title>
+<meta name="description" content="The rules for using pivotdevshop.com: what you can do with the site, what we own, and the limits of our responsibility. Pivot Dev Shop LLC.">
+<link rel="canonical" href="https://pivotdevshop.com/terms">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7B3DFF">
+<!-- Legal page. Plain wording on purpose; the effective date in the byline is the
+     date that counts, so change it with any change to what the terms say.
+     See "Privacy and terms" in CLAUDE.md before editing. -->
+<link rel="stylesheet" href="/styles.css">
+<style>
+  /* Same article shell as garage.html, cut down to what a legal page uses. Every value a token from /styles.css. */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--surface-page); }
+  body { font-family: var(--font-body); background: var(--surface-page); color: var(--text-body); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+  a { color: var(--violet-500); text-decoration: none; }
+  a:hover { color: var(--violet-600); text-decoration: underline; }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 0 var(--space-7); }
+  .narrow { max-width: 720px; margin: 0 auto; }
+
+  .site-header { height: var(--header-height); display: flex; align-items: center; border-bottom: var(--border-hairline); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+  .lockup { display: flex; align-items: center; gap: 1px; }
+  .lockup:hover { text-decoration: none; }
+  .lockup .word { font-family: var(--font-logo); font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: var(--tracking-display); color: var(--logo-word); }
+  .lockup .sub { font-family: var(--font-logo); font-weight: 600; font-size: 26px; line-height: 1; letter-spacing: var(--tracking-display); color: var(--text-muted); margin-left: 9px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px;
+         border-radius: var(--radius-lg); background: var(--color-cta); color: var(--ink-900);
+         font-family: var(--font-display); font-weight: 700; font-size: 17px; line-height: 1;
+         box-shadow: var(--shadow-cta); transition: transform var(--duration-fast) var(--ease-out); }
+  .btn:hover { color: var(--ink-900); text-decoration: none; }
+  .btn:active { transform: var(--press-nudge); }
+  .btn-compact { height: 42px; padding: 0 20px; font-size: 15px; }
+
+  header.hero { background: linear-gradient(165deg, var(--violet-500) 0%, var(--violet-600) 100%); padding: var(--space-10) 0 var(--space-9); text-align: center; color: #fff; }
+  header.hero h1 { color: #fff; font-family: var(--font-logo); font-weight: 700; font-size: clamp(30px, 5.2vw, 46px);
+                   letter-spacing: var(--tracking-display); line-height: 1.1; margin: 0 auto var(--space-4); max-width: 760px; text-wrap: pretty; }
+  header.hero .dek { color: #fff; font-family: var(--font-display); font-weight: 400; font-size: 19px; line-height: 1.55; max-width: 620px; margin: 0 auto; text-wrap: pretty; }
+  .byline { margin-top: var(--space-6); font-size: 13px; font-weight: 600; color: #fff; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .byline span[aria-hidden] { opacity: .5; }
+
+  main.wrap { padding: var(--space-9) var(--space-7) var(--space-8); }
+  main section { margin-bottom: var(--space-8); }
+  h2 { font-family: var(--font-logo); font-weight: 700; color: var(--text-heading); font-size: clamp(22px, 3vw, 28px);
+       letter-spacing: var(--tracking-display); line-height: 1.2; margin-bottom: var(--space-3); text-wrap: pretty; }
+  h3 { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--text-heading); margin: var(--space-5) 0 var(--space-2); }
+  p, li { font-size: 16.5px; text-wrap: pretty; }
+  p { margin-bottom: var(--space-4); }
+  ul { margin: 0 0 var(--space-4) 1.25em; }
+  li { margin-bottom: var(--space-2); }
+  strong { color: var(--text-heading); font-weight: 700; }
+  p.lead { font-size: 19px; color: var(--text-heading); font-weight: 600; }
+
+  .summary { background: var(--surface-card); border-radius: var(--radius-xl); box-shadow: var(--shadow-card); padding: var(--space-6); margin-bottom: var(--space-8); }
+  .summary h2 { font-size: 22px; }
+  .summary ul { margin-bottom: 0; }
+
+  footer { padding: var(--space-7) 0; border-top: var(--border-hairline); }
+  footer .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
+  footer span { font-size: 14px; color: var(--text-body); }
+  footer .links { display: flex; gap: var(--space-3); flex-wrap: wrap; justify-content: center; }
+  footer .links a { font-size: 14px; }
+  footer .links a:not(:last-child)::after { content: ' ·'; color: var(--text-body); }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 var(--space-5); }
+    main.wrap { padding: var(--space-8) var(--space-5) var(--space-7); }
+    .lockup { white-space: nowrap; }
+    .lockup .word, .lockup .sub { font-size: 20px; }
+    .lockup .sub { margin-left: 7px; }
+    .site-header .lockup svg { width: 18px; height: 18px; margin-top: 1.4px; }
+    .btn-compact { height: 38px; padding: 0 16px; font-size: 14px; }
+    footer .bar { justify-content: center; text-align: center; }
+  }
+</style>
+<script src="/analytics.js" defer></script>
+</head>
+<body>
+
+<div class="site-header">
+  <div class="wrap">
+    <a class="lockup" href="/" aria-label="Pivot Dev Shop">
+      <span class="word">Piv</span>
+      <svg viewBox="0 0 64 64" width="23" height="23" aria-hidden="true" style="display:block;margin-top:1.8px;flex:none">
+        <path d="M32 11 A 21 21 0 1 1 17.15 17.15" fill="none" stroke="var(--logo-ring)" stroke-width="9.5" stroke-linejoin="round"/>
+        <path d="M32 2.5 L32 19.5 L46 11 Z" fill="var(--logo-ring)"/>
+      </svg>
+      <span class="word">t</span>
+      <span class="sub">Dev Shop</span>
+    </a>
+    <a class="btn btn-compact" href="/#contact">Start a project</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Terms of Use</h1>
+    <p class="dek">The rules for using this website. Please read them: by using the site, you agree to them.</p>
+    <div class="byline">
+      <span>Effective 30 November 2026</span><span aria-hidden="true">·</span>
+      <span>Pivot Dev Shop LLC</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="narrow">
+
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>This site tells you about our studio and our work. Nothing on it is a contract or a promise of results.</li>
+        <li>Any project we do together is covered by a separate written agreement.</li>
+        <li>What's on the site belongs to us. You can read it and share links to it, but not copy it or use our name or logos.</li>
+        <li>Ideas you email us aren't confidential unless we've both signed an agreement saying so.</li>
+        <li>The site is provided as is, and our responsibility for it is limited.</li>
+        <li>Georgia law applies.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>Agreeing to these terms</h2>
+      <p>These Terms of Use are an agreement between you and <strong>Pivot Dev Shop LLC</strong>, a Georgia limited liability company (“Pivot Dev Shop”, “we”, “us”), and cover your use of pivotdevshop.com (the “site”). By using the site, you agree to these terms and to our <a href="/privacy">Privacy Policy</a>. If you don't agree, please don't use the site. You must be at least 18, or using the site with a parent or guardian's permission.</p>
+    </section>
+
+    <section>
+      <h2>What the site is, and isn't</h2>
+      <p>The site describes our services and shows examples of our work. It's general information, not professional, legal, financial or business advice, and it isn't an offer to do work on any particular terms.</p>
+      <p><strong>Any work we do for you is governed by a separate written agreement</strong> between us. If that agreement and these terms disagree, the agreement wins.</p>
+      <p>Case studies, write-ups and screenshots show what we've built and how. Screenshots may use made-up example data. They describe past work and aren't a promise that your project will have the same timeline, cost or results.</p>
+    </section>
+
+    <section>
+      <h2>What we own</h2>
+      <p>The site and everything on it, including its text, design, images, screenshots, code and the names and logos Pivot Dev Shop, Famous People, Garage, Organized and My Doodles, belong to Pivot Dev Shop LLC or to the people who licensed them to us, and are protected by copyright, trademark and other laws.</p>
+      <p>You may view the site and share links to it. You may not, without our written permission:</p>
+      <ul>
+        <li>copy, republish, sell or make your own versions of the site's content</li>
+        <li>use our names or logos, or suggest that we endorse or are connected to you</li>
+        <li>use the site's content to train or build any artificial intelligence or machine learning product</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Using the site properly</h2>
+      <p>When you use the site, you agree not to:</p>
+      <ul>
+        <li>break the law or help anyone else do so</li>
+        <li>try to get into parts of the site, our accounts or our systems that aren't meant for you</li>
+        <li>interfere with the site, overload it, or introduce viruses or other harmful code</li>
+        <li>scrape or copy the site with automated tools in a way that burdens it or ignores these terms</li>
+        <li>pretend to be someone else, or send us anything unlawful, harmful or misleading</li>
+      </ul>
+      <p>We can limit or block access to the site for anyone who breaks these terms.</p>
+    </section>
+
+    <section>
+      <h2>Ideas and information you send us</h2>
+      <p>We're a studio that hears a lot of product ideas, and we may already be working on, or later work on, something similar to yours. So <strong>anything you send us before we've both signed a written confidentiality agreement or project agreement isn't treated as confidential</strong>, and sending it doesn't create any obligation on us or give you any rights in our work.</p>
+      <p>If you'd like to share something confidential, ask us for a non-disclosure agreement first and wait until it's signed.</p>
+    </section>
+
+    <section>
+      <h2>Other websites</h2>
+      <p>The site links to other websites, including our own products and services we use. We don't control websites we don't run, and we aren't responsible for their content, policies or practices.</p>
+    </section>
+
+    <section>
+      <h2>No warranties</h2>
+      <p><strong>The site is provided “as is” and “as available”.</strong> To the fullest extent the law allows, we make no warranties of any kind, express or implied, about the site, including warranties of merchantability, fitness for a particular purpose, accuracy, title and non-infringement. We don't promise that the site will always be available, error-free, secure or free of viruses, or that its information is complete or up to date.</p>
+    </section>
+
+    <section>
+      <h2>Limits on our responsibility</h2>
+      <p><strong>To the fullest extent the law allows, Pivot Dev Shop LLC and its owners, employees and contractors won't be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of profits, revenue, data or business, arising from or related to the site or these terms</strong>, even if we were told such damages were possible.</p>
+      <p><strong>Our total liability for any claim arising from or related to the site or these terms is limited to one hundred US dollars ($100).</strong></p>
+      <p>Some places don't allow some of these limits, so they may not all apply to you. They don't limit any responsibility the law says can't be limited.</p>
+    </section>
+
+    <section>
+      <h2>Your responsibility</h2>
+      <p>If you break these terms or misuse the site, and that leads to a claim against us, you agree to defend and compensate Pivot Dev Shop LLC and its owners, employees and contractors for the resulting losses and costs, including reasonable legal fees.</p>
+    </section>
+
+    <section>
+      <h2>Which law applies</h2>
+      <p>These terms are governed by the laws of the State of Georgia, United States, without regard to its conflict-of-law rules. Any dispute arising from or related to the site or these terms will be brought only in the state or federal courts located in Georgia, and you and we agree to those courts' jurisdiction.</p>
+    </section>
+
+    <section>
+      <h2>Changes to these terms</h2>
+      <p>We may update these terms. When we do, we'll post the new version here and update the effective date at the top. Using the site after a change means you accept the updated terms. We may also change or remove any part of the site at any time.</p>
+    </section>
+
+    <section>
+      <h2>The rest of the legal details</h2>
+      <p>If any part of these terms can't be enforced, the rest still applies. If we don't enforce a part of these terms right away, we haven't given up the right to enforce it later. These terms and the Privacy Policy are the whole agreement between you and us about the site. A separate written agreement for any project still governs that project.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about these terms: <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a>.</p>
+      <p>Pivot Dev Shop LLC · Georgia, United States</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap bar">
+    <span>Digital product strategy · UX · Build</span>
+    <span class="links">
+      <a href="/blog">Blog</a>
+      <a href="/garage">Garage</a>
+      <a href="/organized">Organized</a>
+      <a href="/my-doodles">My Doodles</a>
+      <a href="/case-study">Famous People case study</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

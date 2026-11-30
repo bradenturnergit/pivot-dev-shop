@@ -35,6 +35,15 @@
         "destination": "/blog-meet-famous-people.html"
       },
       {
+        "//": "The privacy policy and terms of use, linked from every brand page's footer. Same single-rewrite shape as the pages above.",
+        "source": "/privacy",
+        "destination": "/privacy.html"
+      },
+      {
+        "source": "/terms",
+        "destination": "/terms.html"
+      },
+      {
         "//": "Braden's private release log (shipped.html + shipped.js). Locked by sign-in and firestore.rules, not just unlisted — see CLAUDE.md.",
         "source": "/shipped",
         "destination": "/shipped.html"

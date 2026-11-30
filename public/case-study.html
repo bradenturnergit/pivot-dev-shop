@@ -151,6 +151,8 @@
   footer .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
   footer span { font-size: 14px; color: var(--text-body); }
   footer a { font-size: 14px; }
+  footer .links { display: flex; gap: var(--space-3); flex-wrap: wrap; justify-content: center; }
+  footer .links a:not(:last-child)::after { content: ' ·'; color: var(--text-body); }
 
   /* ---------- sketch gallery ---------- */
   .sketch-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
@@ -400,7 +402,11 @@
       <span class="sub" style="font-size:20px">Dev Shop</span>
     </a>
     <span>Digital product strategy · UX · Build</span>
-    <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a>
+    <span class="links">
+      <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </span>
   </div>
 </footer>
 
