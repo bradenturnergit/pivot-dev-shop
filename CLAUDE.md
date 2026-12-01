@@ -529,8 +529,9 @@ or it isn't counted.
   themselves show up without that.
 - Not the same GA property as playfamouspeople.com (`G-B1973HB54T`, in famous-people).
   Separate sites, separate numbers.
-- There is no privacy page or cookie banner. GA sets cookies; if the site starts
-  targeting visitors in the EU/UK, that is the thing to add.
+- There is no cookie banner. GA sets cookies, and `/privacy` says so and links
+  Google's opt-out; if the site starts targeting visitors in the EU/UK, a consent
+  banner is the thing to add.
 
 ## The page is deliberately still noindex
 
