@@ -21,3 +21,8 @@ The same person then designs and builds the product, or the plan goes to the cli
 - [Organized](https://pivotdevshop.com/organized): reads household mail with AI, files it and turns bills into reminders.
 - [Famous People](https://pivotdevshop.com/case-study): a multiplayer party game built from 15-year-old pencil sketches.
 - [My Doodles](https://pivotdevshop.com/my-doodles): photos of sketchbook pages, found, straightened and hung in a shareable gallery.
+
+## Legal
+
+- [Privacy Policy](https://pivotdevshop.com/privacy): what the site collects (Google Analytics and email), who it is shared with and how to opt out.
+- [Terms of Use](https://pivotdevshop.com/terms): the rules for using the site. Governed by Georgia law.

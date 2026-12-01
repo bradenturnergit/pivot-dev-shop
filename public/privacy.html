@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Pivot Dev Shop</title>
+<meta name="description" content="What pivotdevshop.com collects, why, who it's shared with and the choices you have. Pivot Dev Shop LLC.">
+<link rel="canonical" href="https://pivotdevshop.com/privacy">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7B3DFF">
+<!-- Legal page. Plain wording on purpose; the effective date in the byline is the
+     date that counts, so change it with any change to what the policy says.
+     See "Privacy and terms" in CLAUDE.md before editing. -->
+<link rel="stylesheet" href="/styles.css">
+<style>
+  /* Same article shell as garage.html, cut down to what a legal page uses. Every value a token from /styles.css. */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--surface-page); }
+  body { font-family: var(--font-body); background: var(--surface-page); color: var(--text-body); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+  a { color: var(--violet-500); text-decoration: none; }
+  a:hover { color: var(--violet-600); text-decoration: underline; }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 0 var(--space-7); }
+  .narrow { max-width: 720px; margin: 0 auto; }
+
+  .site-header { height: var(--header-height); display: flex; align-items: center; border-bottom: var(--border-hairline); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+  .lockup { display: flex; align-items: center; gap: 1px; }
+  .lockup:hover { text-decoration: none; }
+  .lockup .word { font-family: var(--font-logo); font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: var(--tracking-display); color: var(--logo-word); }
+  .lockup .sub { font-family: var(--font-logo); font-weight: 600; font-size: 26px; line-height: 1; letter-spacing: var(--tracking-display); color: var(--text-muted); margin-left: 9px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px;
+         border-radius: var(--radius-lg); background: var(--color-cta); color: var(--ink-900);
+         font-family: var(--font-display); font-weight: 700; font-size: 17px; line-height: 1;
+         box-shadow: var(--shadow-cta); transition: transform var(--duration-fast) var(--ease-out); }
+  .btn:hover { color: var(--ink-900); text-decoration: none; }
+  .btn:active { transform: var(--press-nudge); }
+  .btn-compact { height: 42px; padding: 0 20px; font-size: 15px; }
+
+  header.hero { background: linear-gradient(165deg, var(--violet-500) 0%, var(--violet-600) 100%); padding: var(--space-10) 0 var(--space-9); text-align: center; color: #fff; }
+  header.hero h1 { color: #fff; font-family: var(--font-logo); font-weight: 700; font-size: clamp(30px, 5.2vw, 46px);
+                   letter-spacing: var(--tracking-display); line-height: 1.1; margin: 0 auto var(--space-4); max-width: 760px; text-wrap: pretty; }
+  header.hero .dek { color: #fff; font-family: var(--font-display); font-weight: 400; font-size: 19px; line-height: 1.55; max-width: 620px; margin: 0 auto; text-wrap: pretty; }
+  .byline { margin-top: var(--space-6); font-size: 13px; font-weight: 600; color: #fff; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .byline span[aria-hidden] { opacity: .5; }
+
+  main.wrap { padding: var(--space-9) var(--space-7) var(--space-8); }
+  main section { margin-bottom: var(--space-8); }
+  h2 { font-family: var(--font-logo); font-weight: 700; color: var(--text-heading); font-size: clamp(22px, 3vw, 28px);
+       letter-spacing: var(--tracking-display); line-height: 1.2; margin-bottom: var(--space-3); text-wrap: pretty; }
+  h3 { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--text-heading); margin: var(--space-5) 0 var(--space-2); }
+  p, li { font-size: 16.5px; text-wrap: pretty; }
+  p { margin-bottom: var(--space-4); }
+  ul { margin: 0 0 var(--space-4) 1.25em; }
+  li { margin-bottom: var(--space-2); }
+  strong { color: var(--text-heading); font-weight: 700; }
+  p.lead { font-size: 19px; color: var(--text-heading); font-weight: 600; }
+
+  .summary { background: var(--surface-card); border-radius: var(--radius-xl); box-shadow: var(--shadow-card); padding: var(--space-6); margin-bottom: var(--space-8); }
+  .summary h2 { font-size: 22px; }
+  .summary ul { margin-bottom: 0; }
+
+  footer { padding: var(--space-7) 0; border-top: var(--border-hairline); }
+  footer .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
+  footer span { font-size: 14px; color: var(--text-body); }
+  footer .links { display: flex; gap: var(--space-3); flex-wrap: wrap; justify-content: center; }
+  footer .links a { font-size: 14px; }
+  footer .links a:not(:last-child)::after { content: ' ·'; color: var(--text-body); }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 var(--space-5); }
+    main.wrap { padding: var(--space-8) var(--space-5) var(--space-7); }
+    .lockup { white-space: nowrap; }
+    .lockup .word, .lockup .sub { font-size: 20px; }
+    .lockup .sub { margin-left: 7px; }
+    .site-header .lockup svg { width: 18px; height: 18px; margin-top: 1.4px; }
+    .btn-compact { height: 38px; padding: 0 16px; font-size: 14px; }
+    footer .bar { justify-content: center; text-align: center; }
+  }
+</style>
+<script src="/analytics.js" defer></script>
+</head>
+<body>
+
+<div class="site-header">
+  <div class="wrap">
+    <a class="lockup" href="/" aria-label="Pivot Dev Shop">
+      <span class="word">Piv</span>
+      <svg viewBox="0 0 64 64" width="23" height="23" aria-hidden="true" style="display:block;margin-top:1.8px;flex:none">
+        <path d="M32 11 A 21 21 0 1 1 17.15 17.15" fill="none" stroke="var(--logo-ring)" stroke-width="9.5" stroke-linejoin="round"/>
+        <path d="M32 2.5 L32 19.5 L46 11 Z" fill="var(--logo-ring)"/>
+      </svg>
+      <span class="word">t</span>
+      <span class="sub">Dev Shop</span>
+    </a>
+    <a class="btn btn-compact" href="/#contact">Start a project</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="dek">What this website collects, why, and the choices you have. We've kept it short because the site collects very little.</p>
+    <div class="byline">
+      <span>Effective 30 November 2026</span><span aria-hidden="true">·</span>
+      <span>Pivot Dev Shop LLC</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="narrow">
+
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>We use Google Analytics to see how many people visit and what they click. It uses cookies.</li>
+        <li>If you email us, we keep your email so we can reply.</li>
+        <li>There are no accounts, forms or payments on this site.</li>
+        <li>We don't sell your information, and we don't run ads.</li>
+        <li>You can opt out of Google Analytics, and you can ask us to delete anything we hold about you.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>Who we are</h2>
+      <p>This website, pivotdevshop.com, is run by <strong>Pivot Dev Shop LLC</strong>, a Georgia limited liability company (“Pivot Dev Shop”, “we”, “us”). You can reach us at <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>What this policy covers</h2>
+      <p>This policy covers pivotdevshop.com. It doesn't cover:</p>
+      <ul>
+        <li><strong>Our own products</strong>, which have their own policies. For example, the Famous People game is covered by the <a href="https://playfamouspeople.com/privacy">Famous People privacy policy</a>.</li>
+        <li><strong>Apps and websites we build for clients.</strong> Information in those is governed by our written agreement with that client and by the client's own privacy policy.</li>
+        <li><strong>Other websites we link to.</strong> They have their own practices, and we aren't responsible for them.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What we collect</h2>
+
+      <h3>When you visit the site</h3>
+      <p>We use <strong>Google Analytics</strong>, a service from Google LLC, to understand how the site is used. When you visit, Google Analytics sets cookies in your browser and collects:</p>
+      <ul>
+        <li>which pages you view and how long you stay</li>
+        <li>how you got here, such as a search engine or a link on another site</li>
+        <li>which buttons and links you click, such as “Start a project” or our email link</li>
+        <li>your approximate location (country and city, worked out from your IP address)</li>
+        <li>your device type, browser, operating system, screen size and language</li>
+      </ul>
+      <p>We see this as totals and trends, not as a record of a named person. Google Analytics doesn't give us your name or email address.</p>
+
+      <h3>When the site is delivered to you</h3>
+      <p>The site is hosted on <strong>Google Firebase Hosting</strong>. Like any web host, it automatically records technical details about each request, such as your IP address, browser, the page requested and the time, so it can deliver the site and protect it from abuse.</p>
+
+      <h3>When you email us</h3>
+      <p>If you write to us, we receive your email address, your name if you include it, and whatever you choose to send. We use it to reply, and if you go on to work with us, to do that work.</p>
+
+      <h3>What we don't collect</h3>
+      <p>The site has no accounts, sign-up forms, newsletter, comments or payments. We don't ask for, and don't want, sensitive information such as health, financial or government ID details. Please don't email it to us.</p>
+    </section>
+
+    <section>
+      <h2>How we use it</h2>
+      <ul>
+        <li>to run, secure and improve the site</li>
+        <li>to see which pages and messages are useful, and which aren't</li>
+        <li>to reply to you and to provide services you ask for</li>
+        <li>to keep business records and meet our legal obligations</li>
+        <li>to protect our rights and prevent misuse of the site</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Who we share it with</h2>
+      <p><strong>We don't sell your personal information, and we don't share it for targeted advertising.</strong> We share it only:</p>
+      <ul>
+        <li><strong>With the providers that run the site for us:</strong> Google (hosting and analytics) and our email provider. They handle it on our behalf under their own terms. Google's use of analytics data is explained in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</li>
+        <li><strong>When the law requires it</strong>, such as a valid court order, or when we need to protect our rights, our users or the public.</li>
+        <li><strong>If the business changes hands.</strong> If Pivot Dev Shop LLC is merged, sold or reorganized, the information may pass to the new owner, who must keep honoring this policy for it.</li>
+      </ul>
+    </section>
+
+    <section id="choices">
+      <h2>Cookies and your choices</h2>
+      <p>The only cookies on this site are the ones Google Analytics sets. You can:</p>
+      <ul>
+        <li><strong>Opt out of Google Analytics</strong> on every site that uses it, by installing Google's free <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>.</li>
+        <li><strong>Block or delete cookies</strong> in your browser's settings. The site works the same without them.</li>
+        <li><strong>Use a content or tracker blocker.</strong> The site doesn't need analytics to work.</li>
+      </ul>
+      <p><strong>Do Not Track.</strong> Some browsers send a “Do Not Track” signal. There's no agreed standard for what it means, so the site doesn't change its behavior when it receives one. The choices above are how to stop analytics.</p>
+    </section>
+
+    <section>
+      <h2>How long we keep it</h2>
+      <p>Google Analytics keeps visit data for the retention period set in our Google Analytics account and then deletes it automatically. Hosting logs are kept by Google for a limited time. We keep emails for as long as we need them to reply, to do any work you hire us for, and to keep ordinary business records.</p>
+    </section>
+
+    <section>
+      <h2>Keeping it safe</h2>
+      <p>The site is served only over an encrypted connection (HTTPS), and we use reasonable measures to protect what we hold. No website or email service is perfectly secure, though, so we can't guarantee absolute security.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>This site is meant for businesses and adults. It isn't directed at children under 13, and we don't knowingly collect information from them. If you think a child has sent us personal information, email us and we'll delete it.</p>
+    </section>
+
+    <section>
+      <h2>Your rights</h2>
+      <p>You can ask us what personal information we hold about you, ask us to correct it, or ask us to delete it. Email <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a> and we'll respond within 30 days. Depending on where you live, you may have other rights under your local law, and we'll honor them as that law requires. We won't treat you differently for asking.</p>
+    </section>
+
+    <section>
+      <h2>Where it's processed</h2>
+      <p>We're based in the United States, and the services we use may process information in the United States and other countries. By using the site, you understand your information may be handled outside the country where you live.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If we change this policy, we'll post the new version here and update the effective date at the top. If a change is significant, we'll make that clear on this page. Using the site after a change means you accept the updated policy.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions or requests about your privacy: <a href="mailto:hello@pivotdevshop.com">hello@pivotdevshop.com</a>.</p>
+      <p>Pivot Dev Shop LLC · Georgia, United States</p>
+      <p>See also our <a href="/terms">Terms of Use</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap bar">
+    <span>Digital product strategy · UX · Build</span>
+    <span class="links">
+      <a href="/blog">Blog</a>
+      <a href="/garage">Garage</a>
+      <a href="/organized">Organized</a>
+      <a href="/my-doodles">My Doodles</a>
+      <a href="/case-study">Famous People case study</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
